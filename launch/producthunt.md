@@ -26,3 +26,5 @@ Links:
 Web: https://lanternjack.jaybulb.com
 Download: https://github.com/nulljosh/lantern-jack/releases/latest
 GitHub: https://github.com/nulljosh/lantern-jack
+
+Post: https://www.producthunt.com/posts/lantern-jack
